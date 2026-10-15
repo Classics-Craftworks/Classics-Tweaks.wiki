@@ -4,6 +4,8 @@ Welcome to the Classic's Tweaks wiki!
 
 TO DO
 
+A full list can be found [here](https://github.com/Classics-Craftworks/Classics-Tweaks/wiki/All-Tweaks)
+
 ## Versions
 
 A list of older versions can be found [here](https://github.com/Classics-Craftworks/Classics-Tweaks/wiki/Versions).
