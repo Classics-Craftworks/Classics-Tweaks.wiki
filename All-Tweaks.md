@@ -13,7 +13,7 @@ Subtly widens music discs and unifies their design for a more cohesive look.
 ## Dye Tweaks
 (Formerly [Classic's Dye Tweaks](https://modrinth.com/resourcepack/classics-dye-tweaks/))
 
-Tweaks the dye textures introduced in Minecraft Java 1.21.9 by:
+Tweaks the dye textures introduced in 1.21.9 by:
 
 * Removing the palette strip from all 16 textures
 * Raising the Blue Dye texture by 1 pixel
@@ -44,6 +44,6 @@ Updates Note Blocks to better match the new 26.4 Jukebox textures.
 ## 26.4 Jukebox Backport
 (Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks/))
 
-Backports the new 26.4 Jukebox textures to Minecraft 1.21.9 - 26.3.
+Backports the new 26.4 Jukebox textures to 1.21.9 - 26.3.
 
 [IMAGE HERE]
