@@ -2,7 +2,7 @@ Welcome to the Classic's Tweaks wiki!
 
 ## Overview
 
-Visit the [Gallery page](https://modrinth.com/datapack/better-craftables/gallery) for a brief look at what Classic's Tweaks has to offer or check out the [Classic's Tweaks wiki page](https://github.com/Classics-Craftworks/Classics-Tweaks/wiki/All-Tweaks) for a full list!
+Check the [wiki page](https://github.com/Classics-Craftworks/Classics-Tweaks/wiki/All-Tweaks) for a full list of changes made by Classic's Tweaks!
 
 * **Disc Tweaks** - Subtly widens music discs and unifies their design for a more cohesive look.
 * **Dye Tweaks** - Tweaks the dye textures introduced in 1.21.9.
