@@ -1,7 +1,7 @@
-**NOTE: This list is correct as of v3.0.0-alpha.1. Earlier versions will not have all of these tweaks, or they may have changed since.**
+**NOTE: This list is correct as of v3.0.0-beta.1. Earlier versions will not have all of these tweaks, or they may have changed since.**
 
 ## Disc Tweaks
-(Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks/))
+(Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks))
 
 Subtly widens music discs and unifies their design for a more cohesive look.
 
@@ -11,7 +11,7 @@ Subtly widens music discs and unifies their design for a more cohesive look.
 ![image](https://i.postimg.cc/dtYmrsrJ/Disc-Tweaks.gif)
 
 ## Dye Tweaks
-(Formerly [Classic's Dye Tweaks](https://modrinth.com/resourcepack/classics-dye-tweaks/))
+(Formerly [Classic's Dye Tweaks](https://modrinth.com/resourcepack/classics-dye-tweaks))
 
 Tweaks the dye textures introduced in 1.21.9 by:
 
@@ -22,7 +22,7 @@ Tweaks the dye textures introduced in 1.21.9 by:
 ![image](https://i.postimg.cc/SNh7CSCQ/Dye-Tweaks.gif)
 
 ## Lantern Tweaks
-(Formerly [Classic's Lantern Tweaks](https://modrinth.com/resourcepack/classics-lantern-tweaks/))
+(Formerly [Classic's Lantern Tweaks](https://modrinth.com/resourcepack/classics-lantern-tweaks))
 
 Tweaks the edges of the following Lanterns, to better match the regular Lantern:
 
@@ -34,16 +34,25 @@ Tweaks the edges of the following Lanterns, to better match the regular Lantern:
 
 ![image](https://i.postimg.cc/VL8BnfnL/Lantern-Tweaks.gif)
 
-## Updated Note Blocks (COMING SOON)
-(Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks/))
+## Updated Note Blocks
+(Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks))
 
 Updates Note Blocks to better match the new 26.4 Jukebox textures.
 
-[IMAGE HERE]
+![image](https://i.postimg.cc/SNSKSFDW/Updated-Note-Blocks.gif)
 
-## 26.4 Jukebox Backport (COMING SOON)
-(Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks/))
+## 26.4 Jukebox Backport
+(Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks))
 
 Backports the new 26.4 Jukebox textures to 1.21.9 - 26.3.
 
-[IMAGE HERE]
+![image](https://i.postimg.cc/yY1N14v0/Jukebox-Backport.gif)
+
+## Zisteau Pigmen
+(Formerly [Zisteau Pigmen](https://modrinth.com/resourcepack/zisteau-pigmen))
+
+In reference to the [former Minecraft YouTuber](https://www.youtube.com/Zisteau) and [Etho's EthoCorp cashier](https://youtu.be/FB5C3L-5SkQ?si=38H1MS752CP7OlIG&t=637) of the same name, adult Zombified Piglins named "Zisteau" will change into Zombie Pigmen.
+
+**This requires OptiFine or a CEM alternative such as [Entity Model Features](https://modrinth.com/mod/entity-model-features)**.
+
+![image](https://i.postimg.cc/02kNkRcm/Zisteau-Pigmen.gif)
