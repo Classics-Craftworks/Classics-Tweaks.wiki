@@ -9,6 +9,7 @@ Visit the [Gallery page](https://modrinth.com/datapack/better-craftables/gallery
 * **Lantern Tweaks** - Tweaks the edges of Soul and Copper Lanterns, to better match the regular Lantern.
 * **Updated Note Blocks** - Updates Note Blocks to better match the new 26.4 Jukebox textures.
 * **26.4 Jukebox Backport** - Backports the new 26.4 Jukebox textures to 1.21.9 - 26.3.
+* **Zisteau Pigmen** - Zombified Piglins named "Zisteau" become Zombie Pigmen. *Requires OptiFine or a CEM alternative such as [Entity Model Features](https://modrinth.com/mod/entity-model-features)*.
 
 ## Toggling Textures
 
