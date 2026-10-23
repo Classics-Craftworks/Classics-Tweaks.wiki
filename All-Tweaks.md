@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.0.0-beta.1. Earlier versions will not have all of these tweaks, or they may have changed since.**
+**NOTE: This list is correct as of v3.0.0-beta.2. Earlier versions will not have all of these tweaks, or they may have changed since.**
 
 ## Disc Tweaks
 (Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks))
@@ -32,7 +32,9 @@ Tweaks the edges of the following Lanterns, to better match the regular Lantern:
 * Weathered Copper Lantern
 * Oxidized Copper Lantern
 
-![image](https://i.postimg.cc/VL8BnfnL/Lantern-Tweaks.gif)
+Also syncs the Soul Lantern glow animation with regular and Copper Lanterns.
+
+![image](https://i.postimg.cc/0QyHwxnd/Lantern-Tweaks.gif)
 
 ## Updated Note Blocks
 (Part of [Classic's Note Block Tweaks](https://modrinth.com/resourcepack/classics-note-block-tweaks))
@@ -55,4 +57,10 @@ In reference to the [former Minecraft YouTuber](https://www.youtube.com/Zisteau)
 
 **This requires OptiFine or a CEM alternative such as [Entity Model Features](https://modrinth.com/mod/entity-model-features)**.
 
-![image](https://i.postimg.cc/02kNkRcm/Zisteau-Pigmen.gif)
+![image](https://i.postimg.cc/G2mSyrKj/Zisteau-Pigmen.gif)
+
+## Zombified Piglin Fix
+
+Fixes Zombified Piglins by flipping their left arm and left leg textures to mirror their right side.
+
+![image](https://i.postimg.cc/sXg0hymP/Zombified-Piglin-Fix.gif)
