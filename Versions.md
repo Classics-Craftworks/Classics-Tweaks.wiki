@@ -11,4 +11,4 @@
 ### 1.21.9 - 1.21.11
 | Minecraft Version | Pack Version
 | :--: | :--: |
-| **1.21.9 - 1.21.11** | [**v3.0.0**](https://modrinth.com/resourcepack/classics-tweaks/versions/v3.0.0
+| **1.21.9 - 1.21.11** | [**v3.0.0**](https://modrinth.com/resourcepack/classics-tweaks/versions/v3.0.0)
