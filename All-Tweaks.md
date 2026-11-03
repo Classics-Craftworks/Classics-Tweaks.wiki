@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.0.0-beta.2. Earlier versions will not have all of these tweaks, or they may have changed since.**
+**NOTE: This list is correct as of v3.1.0-beta.1. Earlier versions will not have all of these tweaks, or they may have changed since.**
 
 ## Disc Tweaks
 (Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks))
@@ -8,7 +8,7 @@ Subtly widens music discs and unifies their design for a more cohesive look.
 * Expands all music disc textures by 1 pixel
 * Refines newer (1.16+) disc textures to better match the style of older discs, while keeping them visually distinct
 
-![image](https://i.postimg.cc/dtYmrsrJ/Disc-Tweaks.gif)
+![image](https://i.postimg.cc/MpM2rPhx/Disc-Tweaks-V2.gif)
 
 ## Dye Tweaks
 (Formerly [Classic's Dye Tweaks](https://modrinth.com/resourcepack/classics-dye-tweaks))
