@@ -73,6 +73,6 @@ Adds outlines to Suspicious Gravel and Suspicious Sand.
 
 ## Netherite Scythe
 
-Retextures the Netherite Hoe into a scythe.
+Retextures the Netherite Hoe into a scythe. (by [Cosmoman_476](https://www.planetminecraft.com/member/cosmoman_476/))
 
 ![image](https://i.postimg.cc/FKr0wgCT/Netherite-Scythe.gif)
