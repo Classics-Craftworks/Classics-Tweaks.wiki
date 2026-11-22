@@ -5,11 +5,14 @@ Welcome to the Classic's Tweaks wiki!
 Check the [wiki page](https://github.com/Classics-Craftworks/Classics-Tweaks/wiki/All-Tweaks) for a full list of changes made by Classic's Tweaks!
 
 * **Disc Tweaks** - Subtly widens music discs and unifies their design for a more cohesive look.
-* **Dye Tweaks** - Tweaks the dye textures introduced in 1.21.9.
-* **Lantern Tweaks** - Tweaks the edges of Soul and Copper Lanterns, to better match the regular Lantern.
+* **Dye Tweaks** - Removes the palette strip from 1.21.9+ dye textures, and fixes some small issues.
+* **Lantern Tweaks** - Tweaks the edges of Soul and Copper Lanterns, to better match the regular Lantern. Also syncs the Soul Lantern glow animation with regular and Copper Lanterns.
 * **Updated Note Blocks** - Updates Note Blocks to better match the new 26.4 Jukebox textures.
 * **26.4 Jukebox Backport** - Backports the new 26.4 Jukebox textures to 1.21.9 - 26.3.
 * **Zisteau Pigmen** - Zombified Piglins named "Zisteau" become Zombie Pigmen. *Requires OptiFine or a CEM alternative such as [Entity Model Features](https://modrinth.com/mod/entity-model-features)*.
+* **Zombified Piglin Fix** - Fixes Zombified Piglins by flipping their left arm and left leg textures to mirror their right side.
+* **Suspicious Outlines** - Adds outlines to Suspicious Gravel and Sand.
+* **Netherite Scythe** - Retextures the Netherite Hoe into a scythe.
 
 ## Toggling Textures
 
