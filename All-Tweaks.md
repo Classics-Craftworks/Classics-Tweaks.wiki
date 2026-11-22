@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.1.0-beta.1. Earlier versions will not have all of these tweaks, or they may have changed since.**
+**NOTE: This list is correct as of v3.1.0-beta.4. Earlier versions will not have all of these tweaks, or they may have changed since.**
 
 ## Disc Tweaks
 (Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks))
@@ -64,3 +64,15 @@ In reference to the [former Minecraft YouTuber](https://www.youtube.com/Zisteau)
 Fixes Zombified Piglins by flipping their left arm and left leg textures to mirror their right side.
 
 ![image](https://i.postimg.cc/sXg0hymP/Zombified-Piglin-Fix.gif)
+
+## Suspicious Outlines
+
+Adds outlines to Suspicious Gravel and Suspicious Sand.
+
+![image](https://i.postimg.cc/N0sRZ7CD/Suspicious-Outlines.gif)
+
+## Netherite Scythe
+
+Retextures the Netherite Hoe into a scythe.
+
+![image](https://i.postimg.cc/FKr0wgCT/Netherite-Scythe.gif)
