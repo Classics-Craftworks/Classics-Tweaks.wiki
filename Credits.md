@@ -1,4 +1,4 @@
-A list of everyone who has contributed to Classic's Tweaks as of v3.1.0-beta.4.
+A list of everyone who has contributed to Classic's Tweaks as of v3.1.0.
 
 Have your own ideas to improve Classic's Tweaks? [Let us know](https://github.com/Classics-Craftworks/Classics-Tweaks/issues/new/choose)!
 
