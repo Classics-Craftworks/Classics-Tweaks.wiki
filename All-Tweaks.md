@@ -1,4 +1,4 @@
-**NOTE: This list is correct as of v3.1.0-beta.4. Earlier versions will not have all of these tweaks, or they may have changed since.**
+**NOTE: This list is correct as of v3.1.0. Earlier versions will not have all of these tweaks, or they may have changed since.**
 
 ## Disc Tweaks
 (Formerly [Classic's Disc Tweaks](https://modrinth.com/resourcepack/classics-disc-tweaks))
