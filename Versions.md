@@ -1,9 +1,9 @@
 ## 2026
 
-### 26.1 - 26.4
+### 26.1 - 26.4.1
 | Minecraft Version | Pack Version
 | :--: | :--: |
-| **26.1 - 26.4** | [**v3.1.0**](https://modrinth.com/resourcepack/classics-tweaks/versions/v3.1.0)
+| **26.1 - 26.4.1** | [**v3.1.0**](https://modrinth.com/resourcepack/classics-tweaks/versions/v3.1.0)
 
 ## 1.21
 
